@@ -1,7 +1,7 @@
 Essa página é atualizada a cada modificação e atualização do projeto. Ela serve principalmente para manter registrado todas as adições e modificações que forem sendo realizadas, assim como créditos necessários, para me facilitar de escrever o relatório de projeto no futuro.
 
 # 0 - Mecânicas base
-### 21 de agosto
+### Busca pelo tutorial certo
 
 Para o projeto funcionar, ele precisa basicamente de um mapa (a praça) em que o usuário consegue colocar e mover itens por ali (o mobiliário urbano). A ideia original era entregar apenas um protótipo para essa disciplina, porém um protótipo no Figma não permite que a principal interação ocorra: o usuário não seria capaz de efetivamente colocar os itens onde ele quisesse no mapa, apenas onde o mobiliário já estivessem definidos previamente no protótipo. O plano então partiu para desenvolver em Unity o programa, considerando que eu já tinha alguma experiência prévia com ele, mas não muito extensa. O problema, então, era desenvolver um programa de considerável complexidade sem ter muito conhecimento de programação; a solução veio de um tipo de jogo que, a primeira vista, parece bastante diferente: os Tower Defense.
 
@@ -11,11 +11,9 @@ O primeiro tutorial considerado foi a [cena de exemplo da própria Unity](https:
 
 Encontrei então, nas minhas pesquisas, um tutorial que prometia ser ainda melhor do que os de Tower Defense, um guia para construir um simples construtor de cidades no Unity. Comecei a acompanhar então a [série de vídeos](https://youtu.be/8ayFCDbfIIM) do canal Sunny Valley Studios, porém esse guia também acabou sendo deixado de lado. A maneira como o código ia sendo construído era muito matemática, se utilizando demasiadamente de contas e cálculos fora do meu nível de compreensão para cumprir as tarefas básicas. Sem entender o código não seria possível editá-lo posteriormente, então voltei para a busca por um novo tutorial na internet.
 
-### 24 de agosto
+### Primeiro conceito
 
 Foi aí que encontrei a série de vídeos [How to make a Tower Defense in Unity (2021)](https://youtu.be/ytauir6XLc8) do canal [Rytech](https://www.youtube.com/c/RytechWasTaken). Esse vídeo possuía de cara uma vantagem grande em relação aos outros dois, que era a maneira como os elementos são posicionados no mapa. Enquanto que todos os outros guias e vídeos que eu encontrei se utilizavam de um grid fixo, em que o jogador precisava posicionar seus itens em uma tabela de quadradinhos pré-definidos, nesse vídeo os objetos são colocados de forma livre pelo mapa, abrindo muito mais opções e maneiras de posicionamento do mobiliário. Além disso, por mais que o código não seja simples, ele é escrito de uma maneira que, pessoalmente, eu achei muito mais compreensível, o que possibilita que edições sejam feitas no futuro para transformar esse Tower Defense no editor de praças desejado.
-
-### 27 de agosto
 
 Depois de alguns dias, o tutorial foi concluído. Eu segui do vídeo todos os trechos sobre a edição e posicionamento de itens no mapa, enquanto ignorei os vídeos sobre armas, inimigos e combate, já que esses não são usados no projeto. No fim, o programa ficou assim:
 
@@ -23,7 +21,7 @@ https://user-images.githubusercontent.com/47862856/187093543-41407d9b-74b6-4d2d-
 
 Cheguei então a uma etapa em que era possível mover a câmera pelo ambiente e posicionar os itens em qualquer lugar disponível do mapa, sendo bloqueado apenas se o item estiver sobre um caminho ou sobre outro objeto colocado anteriormente.
 
-### 28 de agosto
+### Mudança para a praça real
 
 Com a interação base funcionando em um cenário fictício, o desenvolvimento partiu então para o uso do cenário real, a praça Barão de Corumbá, na plataforma. Para isso, foi utilizada a primeira metade do tutorial em vídeo [Create any City in Blender in 20 Minutes](https://youtu.be/NW_djQS_N8U), do canal [CG Geek](https://www.youtube.com/c/CGGeek). Nele, utilizando os dados do Open Street Map por meio de serviços como o Mapbox, foi gerado um clone do relevo e de alguns prédios da região selecionada. O primeiro problema encontrado foi que diversos prédios estão faltando, deixando vazios no mapa, e os que foram importados possuem geometria muito simples e erros na altura. Esses detalhes vão ser corrigidos mais para frente do projeto, já que por enquanto a proposta é apenas validar as mecânicas básicas do sistema.
 
