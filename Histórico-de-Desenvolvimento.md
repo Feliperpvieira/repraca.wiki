@@ -10,4 +10,19 @@ O primeiro tutorial considerado foi a [cena de exemplo da própria Unity](https:
 
 Encontrei então, nas minhas pesquisas, um tutorial que prometia ser ainda melhor do que os de Tower Defense, um guia para construir um simples construtor de cidades no Unity. Comecei a acompanhar então a [série de vídeos](https://youtu.be/8ayFCDbfIIM) do canal Sunny Valley Studios, porém esse guia também acabou sendo deixado de lado. A maneira como o código ia sendo construído era muito matemática, se utilizando demasiadamente de contas e cálculos fora do meu nível de compreensão para cumprir as tarefas básicas. Sem entender o código não seria possível editá-lo posteriormente, então voltei para a busca por um novo tutorial na internet.
 
-Foi aí que encontrei a série de vídeos 
+### 24 de agosto
+
+Foi aí que encontrei a série de vídeos [How to make a Tower Defense in Unity (2021)](https://youtu.be/ytauir6XLc8) do canal [Rytech](https://www.youtube.com/c/RytechWasTaken). Esse vídeo possuía de cara uma vantagem grande em relação aos outros dois, que era a maneira como os elementos são posicionados no mapa. Enquanto que todos os outros guias e vídeos que eu encontrei se utilizavam de um grid fixo, em que o jogador precisava posicionar seus itens em uma tabela de quadradinhos pré-definidos, nesse vídeo os objetos são colocados de forma livre pelo mapa, abrindo muito mais opções e maneiras de posicionamento do mobiliário. Além disso, por mais que o código não seja simples, ele é escrito de uma maneira que, pessoalmente, eu achei muito mais compreensível, o que possibilita que edições sejam feitas no futuro para transformar esse Tower Defense no editor de praças desejado.
+
+### 27 de agosto
+
+Depois de alguns dias, o tutorial foi concluído. Eu segui do vídeo todos os trechos sobre a edição e posicionamento de itens no mapa, enquanto ignorei os vídeos sobre armas, inimigos e combate, já que esses não são usados no projeto. No fim, o programa ficou assim:
+
+https://user-images.githubusercontent.com/47862856/187093543-41407d9b-74b6-4d2d-9cb8-a542bdd8f604.mp4
+
+
+
+
+https://user-images.githubusercontent.com/47862856/187093559-42a0c4cb-9c6d-4a2e-9e74-4cd813e69b56.mp4
+
+
