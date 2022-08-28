@@ -1,5 +1,6 @@
 Essa página é atualizada a cada modificação e atualização do projeto. Ela serve principalmente para manter registrado todas as adições e modificações que forem sendo realizadas, assim como créditos necessários, para me facilitar de escrever o relatório de projeto no futuro.
 
+# 0 - Mecânicas base
 ### 21 de agosto
 
 Para o projeto funcionar, ele precisa basicamente de um mapa (a praça) em que o usuário consegue colocar e mover itens por ali (o mobiliário urbano). A ideia original era entregar apenas um protótipo para essa disciplina, porém um protótipo no Figma não permite que a principal interação ocorra: o usuário não seria capaz de efetivamente colocar os itens onde ele quisesse no mapa, apenas onde o mobiliário já estivessem definidos previamente no protótipo. O plano então partiu para desenvolver em Unity o programa, considerando que eu já tinha alguma experiência prévia com ele, mas não muito extensa. O problema, então, era desenvolver um programa de considerável complexidade sem ter muito conhecimento de programação; a solução veio de um tipo de jogo que, a primeira vista, parece bastante diferente: os Tower Defense.
@@ -20,9 +21,12 @@ Depois de alguns dias, o tutorial foi concluído. Eu segui do vídeo todos os tr
 
 https://user-images.githubusercontent.com/47862856/187093543-41407d9b-74b6-4d2d-9cb8-a542bdd8f604.mp4
 
+Cheguei então a uma etapa em que era possível mover a câmera pelo ambiente e posicionar os itens em qualquer lugar disponível do mapa, sendo bloqueado apenas se o item estiver sobre um caminho ou sobre outro objeto colocado anteriormente.
 
+### 28 de agosto
 
+Com a interação base funcionando em um cenário fictício, o desenvolvimento partiu então para o uso do cenário real, a praça Barão de Corumbá, na plataforma. Para isso, foi utilizada a primeira metade do tutorial em vídeo [Create any City in Blender in 20 Minutes](https://youtu.be/NW_djQS_N8U), do canal [CG Geek](https://www.youtube.com/c/CGGeek). Nele, utilizando os dados do Open Street Map por meio de serviços como o Mapbox, foi gerado um clone do relevo e de alguns prédios da região selecionada. O primeiro problema encontrado foi que diversos prédios estão faltando, deixando vazios no mapa, e os que foram importados possuem geometria muito simples e erros na altura. Esses detalhes vão ser corrigidos mais para frente do projeto, já que por enquanto a proposta é apenas validar as mecânicas básicas do sistema.
+
+As ferramentas do teste anterior foram replicadas aqui, e com uma praça moldada no Blender, o mesmo sistema funciona agora em uma mini cópia virtual da região da Tijuca:
 
 https://user-images.githubusercontent.com/47862856/187093559-42a0c4cb-9c6d-4a2e-9e74-4cd813e69b56.mp4
-
-
