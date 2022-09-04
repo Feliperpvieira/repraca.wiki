@@ -28,3 +28,7 @@ Com a interação base funcionando em um cenário fictício, o desenvolvimento p
 As ferramentas do teste anterior foram replicadas aqui, e com uma praça moldada no Blender, o mesmo sistema funciona agora em uma mini cópia virtual da região da Tijuca:
 
 https://user-images.githubusercontent.com/47862856/187093559-42a0c4cb-9c6d-4a2e-9e74-4cd813e69b56.mp4
+
+### Recomeço de novo
+
+Por mais que o tutorial anterior parecesse promissor, ele trabalhava apenas a movimentação e posicionamento dos objetos no cenário e nada além. Com o andamento do desenvolvimento, percebi uma série de funções que a plataforma precisaria ter, como mover ou deletar um objeto já posicionado, rotacionar os elementos, movimentação da câmera, dentre outras questões. Foi aí que encontrei ao acaso, enquanto navegava na internet por lazer, um diferente tutorial, que cobria todas essas questões e ainda adicionava outras: o vídeo [How to make a simple BUILDING SYSTEM in Unity C#!](https://youtu.be/YuGabUUSqlE) do canal [Ludorem Studios](https://www.youtube.com/channel/UCSMlisHHCZ_-ewoDO1FVtvw).
