@@ -31,6 +31,28 @@ As ferramentas do teste anterior foram replicadas aqui, e com uma praça moldada
 ![image](https://user-images.githubusercontent.com/47862856/188480701-d617a626-e2f8-47ba-ac68-54ad495c8b23.png)
 Vídeo: https://user-images.githubusercontent.com/47862856/187093559-42a0c4cb-9c6d-4a2e-9e74-4cd813e69b56.mp4
 
+***
+
 ### Recomeço de novo
 
 Por mais que o tutorial anterior parecesse promissor, ele trabalhava apenas a movimentação e posicionamento dos objetos no cenário e nada além. Com o andamento do desenvolvimento, percebi uma série de funções que a plataforma precisaria ter, como mover ou deletar um objeto já posicionado, rotacionar os elementos, movimentação da câmera, dentre outras questões. Foi aí que encontrei ao acaso, enquanto navegava na internet por lazer, um diferente tutorial, que cobria todas essas questões e ainda adicionava outras: o vídeo [How to make a simple BUILDING SYSTEM in Unity C#!](https://youtu.be/YuGabUUSqlE) do canal [Ludorem Studios](https://www.youtube.com/channel/UCSMlisHHCZ_-ewoDO1FVtvw).
+
+Ao concluir a série de três tutoriais, possuía uma cópia exata do projeto desenvolvido no guia do canal. Nele é possível adicionar e mover os objetos, selecionar aqueles já posicionados, adicionando uma linha branca ao redor para destacar, e rotacionar os itens.
+
+| ![Screenshot_20220904-142520_rePraa](https://user-images.githubusercontent.com/47862856/188484672-2928857e-c10e-46d2-acbb-f1ca4bedd1bf.jpg) | ![Screenshot_20220904-142527_rePraa](https://user-images.githubusercontent.com/47862856/188484705-4f7d8366-dfb6-474a-8aca-dd40250e0df4.jpg) |
+| --- | --- |
+| Mapa para posicionamento de objetos | Menu de seleção de um objeto |
+
+### Ida à praça 2
+
+Seguindo o mesmo processo da versão anterior, o passo seguinte foi novamente mudar a ambientação do projeto para a praça escolhida.
+
+| ![Screenshot_20220904-140946_rePraa](https://user-images.githubusercontent.com/47862856/188488069-562ba48e-c23c-4357-8dd7-9bbd806c9bb6.jpg) | ![Screenshot_20220904-140955_rePraa](https://user-images.githubusercontent.com/47862856/188488072-dc766577-bc2a-4d69-a5e9-17b7300d5320.jpg) |
+| --- | --- |
+| Mapa alterado para a praça real | Menu de seleção da gangorra |
+
+### Adição do mobiliário
+
+| ![Screenshot_20220905-120339_rePraa](https://user-images.githubusercontent.com/47862856/188489477-c6a18e5b-bcc9-4523-8d06-e26f38aac623.jpg) | ![Screenshot_20220905-120345_rePraa](https://user-images.githubusercontent.com/47862856/188489480-afc33746-f840-4b9f-8383-ee0f43c6b473.jpg) |
+| --- | --- |
+| Mapa alterado para a praça real | Menu de seleção da gangorra |
