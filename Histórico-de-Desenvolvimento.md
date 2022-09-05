@@ -53,6 +53,10 @@ Seguindo o mesmo processo da versão anterior, o passo seguinte foi novamente mu
 
 ### Adição do mobiliário
 
-| ![Screenshot_20220905-120339_rePraa](https://user-images.githubusercontent.com/47862856/188489477-c6a18e5b-bcc9-4523-8d06-e26f38aac623.jpg) | ![Screenshot_20220905-120345_rePraa](https://user-images.githubusercontent.com/47862856/188489480-afc33746-f840-4b9f-8383-ee0f43c6b473.jpg) |
+| ![Screenshot_20220905-190546_rePraa](https://user-images.githubusercontent.com/47862856/188516413-8d5b91e9-8f49-46aa-b131-98c24e60dfb6.jpg) | ![Screenshot_20220905-190600_rePraa](https://user-images.githubusercontent.com/47862856/188516421-21481399-ecdc-4110-8592-962afdd489f6.jpg) |
 | --- | --- |
 | Mapa alterado para a praça real | Menu de seleção da gangorra |
+
+
+
+
