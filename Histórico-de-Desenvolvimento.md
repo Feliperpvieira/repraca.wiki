@@ -17,9 +17,10 @@ Foi aí que encontrei a série de vídeos [How to make a Tower Defense in Unity 
 
 Depois de alguns dias, o tutorial foi concluído. Eu segui do vídeo todos os trechos sobre a edição e posicionamento de itens no mapa, enquanto ignorei os vídeos sobre armas, inimigos e combate, já que esses não são usados no projeto. No fim, o programa ficou assim:
 
-https://user-images.githubusercontent.com/47862856/187093543-41407d9b-74b6-4d2d-9cb8-a542bdd8f604.mp4
+Cheguei então a uma etapa em que era possível mover a câmera pelo ambiente e posicionar os itens em qualquer lugar disponível do mapa, sendo o posicionamento bloqueado se o item estiver sobre um caminho ou sobre outro objeto colocado anteriormente.
 
-Cheguei então a uma etapa em que era possível mover a câmera pelo ambiente e posicionar os itens em qualquer lugar disponível do mapa, sendo bloqueado apenas se o item estiver sobre um caminho ou sobre outro objeto colocado anteriormente.
+![image](https://user-images.githubusercontent.com/47862856/188480402-ae14010a-6f6e-4efc-9a80-d0424e0b5281.png)
+Vídeo: https://user-images.githubusercontent.com/47862856/187093543-41407d9b-74b6-4d2d-9cb8-a542bdd8f604.mp4
 
 ### Mudança para a praça real
 
@@ -27,7 +28,8 @@ Com a interação base funcionando em um cenário fictício, o desenvolvimento p
 
 As ferramentas do teste anterior foram replicadas aqui, e com uma praça moldada no Blender, o mesmo sistema funciona agora em uma mini cópia virtual da região da Tijuca:
 
-https://user-images.githubusercontent.com/47862856/187093559-42a0c4cb-9c6d-4a2e-9e74-4cd813e69b56.mp4
+![image](https://user-images.githubusercontent.com/47862856/188480701-d617a626-e2f8-47ba-ac68-54ad495c8b23.png)
+Vídeo: https://user-images.githubusercontent.com/47862856/187093559-42a0c4cb-9c6d-4a2e-9e74-4cd813e69b56.mp4
 
 ### Recomeço de novo
 
