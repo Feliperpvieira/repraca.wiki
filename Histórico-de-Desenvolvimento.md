@@ -51,6 +51,8 @@ Seguindo o mesmo processo da versão anterior, o passo seguinte foi novamente mu
 | --- | --- |
 | Mapa alterado para a praça real | Menu de seleção da gangorra |
 
+Vídeo: https://user-images.githubusercontent.com/47862856/189159277-7fce7f5b-7d98-4455-8e06-c34db2aa7946.mp4
+
 ### Adição do mobiliário
 
 | ![Screenshot_20220905-190546_rePraa](https://user-images.githubusercontent.com/47862856/188516413-8d5b91e9-8f49-46aa-b131-98c24e60dfb6.jpg) | ![Screenshot_20220905-190600_rePraa](https://user-images.githubusercontent.com/47862856/188516421-21481399-ecdc-4110-8592-962afdd489f6.jpg) |
@@ -58,5 +60,13 @@ Seguindo o mesmo processo da versão anterior, o passo seguinte foi novamente mu
 | Mapa alterado para a praça real | Menu de seleção da gangorra |
 
 
+### Teste do menu móvel
 
+![Screenshot_20220908-075852_rePraa](https://user-images.githubusercontent.com/47862856/189158850-54ba3c94-f137-4463-9e41-2f78fd031539.jpg)
+
+| ![Screenshot_20220908-080005_rePraa](https://user-images.githubusercontent.com/47862856/189158934-36fe1123-abdd-4fed-9b1f-fc0a8b74753a.jpg) | ![Screenshot_20220908-080018_rePraa](https://user-images.githubusercontent.com/47862856/189158950-2610d881-4e65-4f9d-899c-be8540c80115.jpg) |
+| --- | --- |
+| Menu móvel próximo do objeto selecionado | Menu totalmente longe do objeto com zoom da câmera alterado |
+
+Vídeo: https://user-images.githubusercontent.com/47862856/189159293-48e13b44-661f-480f-9fa0-9cdb851003cc.mp4
 
