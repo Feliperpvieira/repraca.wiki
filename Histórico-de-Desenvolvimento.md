@@ -57,7 +57,7 @@ Vídeo: https://user-images.githubusercontent.com/47862856/189159277-7fce7f5b-7d
 
 | ![Screenshot_20220905-190546_rePraa](https://user-images.githubusercontent.com/47862856/188516413-8d5b91e9-8f49-46aa-b131-98c24e60dfb6.jpg) | ![Screenshot_20220905-190600_rePraa](https://user-images.githubusercontent.com/47862856/188516421-21481399-ecdc-4110-8592-962afdd489f6.jpg) |
 | --- | --- |
-| Mapa alterado para a praça real | Menu de seleção da gangorra |
+| Adição de outras peças do mobiliário | Menu de seleção do poste |
 
 
 ### Teste do menu móvel
@@ -66,7 +66,14 @@ Vídeo: https://user-images.githubusercontent.com/47862856/189159277-7fce7f5b-7d
 
 | ![Screenshot_20220908-080005_rePraa](https://user-images.githubusercontent.com/47862856/189158934-36fe1123-abdd-4fed-9b1f-fc0a8b74753a.jpg) | ![Screenshot_20220908-080018_rePraa](https://user-images.githubusercontent.com/47862856/189158950-2610d881-4e65-4f9d-899c-be8540c80115.jpg) |
 | --- | --- |
-| Menu móvel próximo do objeto selecionado | Menu totalmente longe do objeto com zoom da câmera alterado |
+| Menu móvel próximo do objeto selecionado | Menu longe do objeto pelo zoom da câmera alterado |
 
 Vídeo: https://user-images.githubusercontent.com/47862856/189159293-48e13b44-661f-480f-9fa0-9cdb851003cc.mp4
 
+### Mudanças na interface
+
+| ![Screenshot_20220908-105413_rePraa](https://user-images.githubusercontent.com/47862856/189346931-f23ff6fb-bcb3-443f-8f57-b73c3e8452f9.jpg) | ![Screenshot_20220908-142941_rePraa](https://user-images.githubusercontent.com/47862856/189346944-bebf932a-a1b1-4142-97f9-eba625f6b954.jpg) |
+| --- | --- |
+| Menu de objetos e seleção movido e reorganizados | Objeto banco adicionado junto da nova interface |
+
+Lançamento da versão 0.0.1-alpha: https://github.com/Feliperpvieira/rePraca/releases/tag/v0.0.1-alpha
