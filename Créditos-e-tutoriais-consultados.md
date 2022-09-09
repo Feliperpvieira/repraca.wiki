@@ -8,6 +8,7 @@
 ### Modelagem 3D
 * Corrigir rotação dos objetos do Blender pro Unity: [FBX rotation fix for Unity](https://www.katsbits.com/codex/fbx-unity-rotation/)
 * Como exportar arquivos do Blender pro Unity: [Blender to Unity: How to Export/Import Models](https://all3dp.com/2/blender-to-unity-how-to-import-blender-models-in-unity/)
+* Mapa em 3D da praça e arredores: [Create any City in Blender in 20 Minutes](https://youtu.be/NW_djQS_N8U)
 
 ### Modelos 3D
 * Árvore temporária: [Maple tree](https://sketchfab.com/3d-models/maple-tree-4b27adcf92f644bdabf8ecc6c5bef399)
