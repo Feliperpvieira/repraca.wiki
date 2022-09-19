@@ -77,3 +77,29 @@ Vídeo: https://user-images.githubusercontent.com/47862856/189159293-48e13b44-66
 | Menu de objetos e seleção movido e reorganizados | Objeto banco adicionado junto da nova interface |
 
 Lançamento da versão 0.0.1-alpha: https://github.com/Feliperpvieira/rePraca/releases/tag/v0.0.1-alpha
+
+### Praça com jardim
+
+| ![Screenshot_20220919-124613_rePraa](https://user-images.githubusercontent.com/47862856/191060559-7a928931-dcad-4959-92df-9a9429d80ea4.jpg) | ![Screenshot_20220909-221418_rePraa](https://user-images.githubusercontent.com/47862856/191060547-a6bc0d9a-5414-41d4-8fee-e263d7b2896f.jpg) |
+| --- | --- |
+| Praça com jardim nas proporções reais | Praça e jardim ocupados com móveis |
+
+### Movimento da câmera com objetos
+
+Até agora não era possível mover a câmera enquanto movia um objeto, pois o deslize do dedo para arrastar o objeto de um ponto a outro acabava movimentando a câmera no sentido oposto. O código foi então modificado e agora possui 2 diferentes formas de movimentação: a tradicional, que ocorre quando não há nenhum objeto sendo movido e funciona pelo arrastar do dedo na tela; e a nova maneira, que ocorre quando você movimenta um objeto. Nela, a câmera se movimenta de acordo com o canto da tela que o seu dedo está, ou seja, se você estiver arrastando o dedo para o topo da tela, a câmera irá se mover para o topo.
+
+Vídeo: https://user-images.githubusercontent.com/47862856/191061107-463cd800-689d-4b63-8a02-3d5a779afb82.mp4
+
+# 1 - Interface
+Com as principais mecânicas da base da plataforma já funcionais, foi hora de partir para a melhoria da interface e parte gráfica do aplicativo.
+
+### Ícones por palavras
+
+| ![Screenshot_20220919-125052_rePraa](https://user-images.githubusercontent.com/47862856/191062516-3000e176-9945-40b1-a593-b646c54d9941.jpg) | ![Screenshot_20220919-125057_rePraa](https://user-images.githubusercontent.com/47862856/191062525-054ee165-7999-47e4-a10a-1574f9dc8d4c.jpg) |
+| --- | --- |
+| Botão de informação e edição ao selecionar objeto | Botões para remover, girar e posicionar objetos |
+
+A lista de objetos para serem posicionados foi movido para dentro do botão "Objetos +" no topo da tela. Essa tela ainda está em estágio primário:
+
+![Screenshot_20220919-125104_rePraa](https://user-images.githubusercontent.com/47862856/191062529-635effb5-1448-48ff-9943-ff7c479b7b96.jpg)
+
