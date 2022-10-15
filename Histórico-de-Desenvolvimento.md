@@ -121,3 +121,5 @@ Vídeo: https://user-images.githubusercontent.com/47862856/195900306-30e7eba7-e3
 Escorrega e bicicletário em U invertido adicionados
 
 ![image](https://user-images.githubusercontent.com/47862856/195989342-32118f8e-821f-4dc3-bfe1-9c05cacc031d.png)
+
+### Atualizado para Android Adaptive Icons 
