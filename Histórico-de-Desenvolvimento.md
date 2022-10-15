@@ -103,3 +103,21 @@ A lista de objetos para serem posicionados foi movido para dentro do botão "Obj
 
 ![Screenshot_20220919-125104_rePraa](https://user-images.githubusercontent.com/47862856/191062529-635effb5-1448-48ff-9943-ff7c479b7b96.jpg)
 
+### Botões de sistema X objetos
+A interface passou por novas mudanças. A tipografia foi alterada para Cabin e o botão de Adicionar + objetos foi movido para o canto inferior direito, abrindo o espaço no topo da tela para os botões de status do sistema: informações, dia e noite, ângulo de câmera e concluir.
+
+![image](https://user-images.githubusercontent.com/47862856/195988404-1a0131fa-025c-4bae-b783-c450a9ca1015.png)
+
+A tela de adicionar objetos sofreu leves ajustes e agora possui um scroll horizontal. Ela ainda está longe de concluída.
+
+![image](https://user-images.githubusercontent.com/47862856/195988451-335acec6-32ad-41ec-8b8b-9ce82d163b8c.png)
+
+### Ângulo de câmera
+O botão de alterar ângulo de câmera agora está funcional e varia a visão entre topo (90⁰) e inclinado (40⁰)
+
+Vídeo: https://user-images.githubusercontent.com/47862856/195900306-30e7eba7-e35f-40c1-951e-05aee2913237.mp4
+
+### Novos objetos 
+Escorrega e bicicletário em U invertido adicionados
+
+![image](https://user-images.githubusercontent.com/47862856/195989342-32118f8e-821f-4dc3-bfe1-9c05cacc031d.png)
