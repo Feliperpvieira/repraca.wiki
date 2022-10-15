@@ -123,3 +123,12 @@ Escorrega e bicicletário em U invertido adicionados
 ![image](https://user-images.githubusercontent.com/47862856/195989342-32118f8e-821f-4dc3-bfe1-9c05cacc031d.png)
 
 ### Atualizado para Android Adaptive Icons 
+
+| ![icon antes](https://user-images.githubusercontent.com/47862856/195990721-4e437346-0d8a-4866-933d-e4862e31c8c0.jpg) | ![icon depois](https://user-images.githubusercontent.com/47862856/195990722-1bcd9df5-ab69-4a43-a12b-cfb0f26b0f97.jpg) |
+| --- | --- |
+| Antes | Depois |
+
+O ícone agora é construído por um ícone em primeiro plano e um fundo atrás, separados, que são montados pelo Android
+| ![3-mesa](https://user-images.githubusercontent.com/47862856/195990774-1b434b78-63a4-41b1-b0b2-84f63443179f.png) | ![3-fundo](https://user-images.githubusercontent.com/47862856/195990768-4de7f226-5f31-491d-b7d3-88cd441c21f4.png) |
+| --- | --- |
+| Ícone | Fundo |
