@@ -132,3 +132,10 @@ O ícone agora é construído por um ícone em primeiro plano e um fundo atrás,
 | ![3-mesa](https://user-images.githubusercontent.com/47862856/195990774-1b434b78-63a4-41b1-b0b2-84f63443179f.png) | ![3-fundo](https://user-images.githubusercontent.com/47862856/195990768-4de7f226-5f31-491d-b7d3-88cd441c21f4.png) |
 | --- | --- |
 | Ícone | Fundo |
+
+### Dia e noite, Noite e dia
+
+| ![image](https://user-images.githubusercontent.com/47862856/196052365-0f6cb11d-f148-4b55-b6d0-86d9c227c992.png) | ![image](https://user-images.githubusercontent.com/47862856/196052369-6a9424ae-25ce-4194-bcbe-631dc278e009.png) |
+| --- | --- |
+| Dia | Noite |
+Vídeo: https://youtu.be/02aII1p8VhA
