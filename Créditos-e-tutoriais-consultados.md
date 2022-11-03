@@ -4,6 +4,7 @@
 
 ### Interface
 * Evitar que o toque na interface mude os objetos de lugar: [IsPointerOverGameObject doesn't work on TouchPhase.Ended?](https://answers.unity.com/questions/1269579/ispointerovergameobject-doesnt-work-on-touchphasee.html)
+* Salvar captura de tela: https://answers.unity.com/questions/37134/is-it-possible-to-save-rendertextures-into-png-fil.html
 
 ### Modelagem 3D
 * Corrigir rotação dos objetos do Blender pro Unity: [FBX rotation fix for Unity](https://www.katsbits.com/codex/fbx-unity-rotation/)
