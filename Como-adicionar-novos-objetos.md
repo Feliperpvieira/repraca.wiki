@@ -36,6 +36,37 @@ Caso o objeto continue aparecendo de lado no Unity mesmo marcando a caixa de App
 \
 Agora que o modelo já foi exportado corretamente, pode fechar o Blender. Preste atenção para **não** salvar o arquivo por cima da versão anterior, pois ele agora está como um modelo único, dificultando uma edição futura. Salve como cópia ou descarte essa versão. 
 
+## Fazendo a foto do objeto - Blender
+
+Para que os jogadores possam visualizar o objeto antes de selecioná-lo, é preciso que haja uma foto para o ilustrar. 
+1. Abra o **arquivo "Estudio de Fotos"** no Blender. Esse arquivo já possui a câmera e iluminação configurados, não mexa em nenhum desses dois.
+
+2. No menu **File > Import > FBX** selecione o arquivo .fbx do objeto que você acabou de exportar. Faça as rotações necessárias para que ele fique de frente para a câmera.
+<img width="1495" alt="image" src="https://user-images.githubusercontent.com/47862856/200175578-da5ffb78-68a5-4e79-b3d8-0331b940317a.png">
+
+3. O objeto deve ficar em uma angulação de **45º no eixo Z** para obter a inclinação para a direita desejada. A posição do objeto na cena é livre, ele deve ser colocado de modo a ocupar o máximo de espaço possível da área capturada pela câmera.
+<img width="1495" alt="image" src="https://user-images.githubusercontent.com/47862856/200175730-095f510c-e730-4f6e-a87c-99b2c7ff981c.png">
+
+4. Vá no menu **Render > Render Image**
+<img width="1495" alt="image" src="https://user-images.githubusercontent.com/47862856/200175830-eed88c3a-811f-4aa4-9f86-9389d60da350.png">
+
+5. Agora vá em **Image > Save as**
+<img width="398" alt="image" src="https://user-images.githubusercontent.com/47862856/200175886-7cd71de4-0151-427b-8724-d22409cf34b2.png">
+
+6. Dê um nome para o arquivo e salve a imagem
+
+## Adicionando a imagem no projeto - Unity
+
+1. Abra a pasta "Img-objetos" dentro da pasta "Sprites"
+
+2. Arraste o arquivo de imagem que você acabou de gerar para essa pasta
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/47862856/200176018-a913cef1-70e8-4860-a0e6-8540171fd6ba.png">
+
+3. No topo da tela em Texture Type selecione Sprite (2D and UI) e depois clique em Apply na parte inferior da lista.
+![img config foto](https://user-images.githubusercontent.com/47862856/200176187-9d4cb38e-a5a0-4717-8df8-c8b61d548e10.png)
+
+Pronto! A imagem está pronta para ser usada
+
 ## Configurando o objeto no jogo - Unity
 Abra o projeto no Unity e vá para a pasta de modelos 3D.
 
@@ -72,3 +103,12 @@ Abra o projeto no Unity e vá para a pasta de modelos 3D.
 <img width="1497" alt="image" src="https://user-images.githubusercontent.com/47862856/195933231-e2f630d6-27b9-415a-a898-b650a020a186.png">
 
 Pronto! O prefab já está salvo e corretamente configurado. Você já pode deletar o objeto original da hierarquia da cena e ficar apenas com o prefab.
+
+## Adicionando o objeto na lista - Unity
+
+Agora que o prefab já está configurado corretamente, é hora de torná-lo acessível para o jogador.
+
+1. Vá para a pasta **Dados dos objetos** e clique com o botão direito. Selecione **Create > Dados do objeto**. Nomeie o arquivo com o nome do objeto que está sendo adicionado
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/47862856/200174775-44421ba1-d246-4d61-90a0-c03c50fd53f0.png">
+
+2. 
