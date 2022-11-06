@@ -15,3 +15,4 @@
 ### Modelos 3D
 * Árvore temporária: [Maple tree](https://sketchfab.com/3d-models/maple-tree-4b27adcf92f644bdabf8ecc6c5bef399)
 * Figura humana temporária: [Dummy Customer Person Men GHD](https://3dwarehouse.sketchup.com/model/12327906-4937-4886-b50a-767f075f10b1/Dummy-Customer-Person-Men-GHD)
+* Palmeira https://sketchfab.com/3d-models/free-game-ready-palm-e8c0ea53410947b0b7f20d33702f4098
