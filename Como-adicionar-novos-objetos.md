@@ -111,4 +111,13 @@ Agora que o prefab já está configurado corretamente, é hora de torná-lo aces
 1. Vá para a pasta **Dados dos objetos** e clique com o botão direito. Selecione **Create > Dados do objeto**. Nomeie o arquivo com o nome do objeto que está sendo adicionado
 <img width="1440" alt="image" src="https://user-images.githubusercontent.com/47862856/200174775-44421ba1-d246-4d61-90a0-c03c50fd53f0.png">
 
-2. 
+2. Preencha todos os campos de informação do arquivo, arrastando o prefab para o campo "Prefab" e o sprite para "Imagem do objeto"
+<img width="351" alt="image" src="https://user-images.githubusercontent.com/47862856/200176768-fff8e384-683e-4e03-b4cc-bc177d1bfb70.png">
+
+3. Agora, na hierarquia, abra o objeto Canvas - Paineis > Objetos > Scroll > Grid Add Objetos
+<img width="321" alt="image" src="https://user-images.githubusercontent.com/47862856/200176867-0dbe571a-6a88-48f0-afa3-6e6c8d6d6e43.png">
+
+4. Arraste o arquivo de dados para a Lista Todos os Dados. Posicione ela em ordem alfabética
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/47862856/200176888-63cb6ddf-1d46-44c8-a36b-df4aec8c7378.png">
+
+Pronto! Agora ao dar play o objeto já está aparecendo no menu e pode ser utilizado pelos usuários dentro da plataforma.
