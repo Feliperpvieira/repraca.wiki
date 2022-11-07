@@ -139,3 +139,23 @@ O ícone agora é construído por um ícone em primeiro plano e um fundo atrás,
 | --- | --- |
 | Dia | Noite |
 Vídeo: https://youtu.be/02aII1p8VhA
+
+### Ficha de informações
+![Screenshot_20221027-094544_rePraa](https://user-images.githubusercontent.com/47862856/200204470-ff4feb49-e801-4a2c-a4fe-16e125c78c2b.jpg)
+![Screenshot_20221027-094557_rePraa](https://user-images.githubusercontent.com/47862856/200204481-53cca5ed-ae21-4b80-a2ae-4c596a210a36.jpg)
+Vídeo: https://youtu.be/2DXhBzQ76hg
+
+Ajuste posterior:
+
+![Screenshot_20221103-124849_rePraa](https://user-images.githubusercontent.com/47862856/200204738-0cd7154d-a220-4b2f-b174-affd64728777.jpg)
+
+
+### Captura da praça
+![Screenshot_20221103-124857_rePraa](https://user-images.githubusercontent.com/47862856/200204720-ab50af43-7928-47f2-98a4-ac6f663c2a27.jpg)
+
+### Informações da praça
+![Screenshot_20221106-134308_rePraa](https://user-images.githubusercontent.com/47862856/200204762-12eec9ec-ae6c-45cf-8438-ed2f2d70019c.jpg)
+
+### Novos objetos
+![Screenshot_20221106-173632_rePraa](https://user-images.githubusercontent.com/47862856/200204775-b73ddacd-b80f-489f-b19c-d8ed18003f2e.jpg)
+
