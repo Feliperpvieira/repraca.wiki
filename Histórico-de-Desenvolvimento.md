@@ -176,3 +176,6 @@ Adição do menu:
 
 ### Ainda mais objetos
 ![Screenshot_20221125-180213_rePraa](https://user-images.githubusercontent.com/47862856/204055108-e395e76b-abef-416c-8c0d-8675a705800d.jpg)
+
+v0.2.0-beta lançada
+https://github.com/Feliperpvieira/rePraca/releases/tag/v0.2.0-beta
