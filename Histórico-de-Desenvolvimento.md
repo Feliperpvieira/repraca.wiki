@@ -153,9 +153,23 @@ Ajuste posterior:
 ### Captura da praça
 ![Screenshot_20221103-124857_rePraa](https://user-images.githubusercontent.com/47862856/200204720-ab50af43-7928-47f2-98a4-ac6f663c2a27.jpg)
 
+Tela reformulada posteriormente:
+![Screenshot_20221125-173609_rePraa](https://user-images.githubusercontent.com/47862856/204054751-b4cc7de3-c8b6-45ce-9da9-3f83a14ba26b.jpg)
+
 ### Informações da praça
 ![Screenshot_20221106-134308_rePraa](https://user-images.githubusercontent.com/47862856/200204762-12eec9ec-ae6c-45cf-8438-ed2f2d70019c.jpg)
+
+Adição do menu:
+![Screenshot_20221125-175121_rePraa](https://user-images.githubusercontent.com/47862856/204054766-63e70ece-7a19-40b0-b51d-cfc4f81b44db.jpg)
+
+### Guia de ajuda
+![Screenshot_20221125-175132_rePraa](https://user-images.githubusercontent.com/47862856/204054780-7397fd55-f508-4457-915f-1f924f6008d7.jpg)
 
 ### Novos objetos
 ![Screenshot_20221106-173632_rePraa](https://user-images.githubusercontent.com/47862856/200204775-b73ddacd-b80f-489f-b19c-d8ed18003f2e.jpg)
 
+### Splash screen refeita
+![Screenshot_20221125-173457_rePraa](https://user-images.githubusercontent.com/47862856/204054807-69d90acf-13d8-41e3-bfad-8cfec4cceeb8.jpg)
+
+### Tela inicial
+![Screenshot_20221125-173503_rePraa](https://user-images.githubusercontent.com/47862856/204054819-fefc5056-012a-410e-b20a-41779c2c0077.jpg)
