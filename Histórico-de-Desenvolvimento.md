@@ -173,3 +173,6 @@ Adição do menu:
 
 ### Tela inicial
 ![Screenshot_20221125-173503_rePraa](https://user-images.githubusercontent.com/47862856/204054819-fefc5056-012a-410e-b20a-41779c2c0077.jpg)
+
+### Ainda mais objetos
+![Screenshot_20221125-180213_rePraa](https://user-images.githubusercontent.com/47862856/204055108-e395e76b-abef-416c-8c0d-8675a705800d.jpg)
