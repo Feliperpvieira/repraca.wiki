@@ -179,3 +179,5 @@ Adição do menu:
 
 v0.2.0-beta lançada
 https://github.com/Feliperpvieira/rePraca/releases/tag/v0.2.0-beta
+
+Vídeo: https://youtu.be/WHm0KwVIdy4?list=PLVfOx-8w-BCbejEK0nGP93X7UIQ96n0Fp
