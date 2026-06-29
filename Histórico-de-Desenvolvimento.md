@@ -181,3 +181,18 @@ v0.2.0-beta lançada
 https://github.com/Feliperpvieira/rePraca/releases/tag/v0.2.0-beta
 
 Vídeo: https://youtu.be/WHm0KwVIdy4?list=PLVfOx-8w-BCbejEK0nGP93X7UIQ96n0Fp
+
+# 2 - Aqui, de novo: dessa vez para acabar
+### Envio das praças para a nuvem
+O demo day, na faculdade, foi feito com o envio das praças de forma manual. As imagens eram salvas na galeria do tablet que estava disponível para uso e, quando havia uma pausa, eu enviava as fotos para o servidor. Depois o site que eu desenvolvi coletava automaticamente todas as imagens e exibia, então bastava um refresh na página e elas iriam aparecer ali. Claro que, para a dinâmica do dia de testes, em que havia apenas um dispositivo e poucas pessoas, isso era o suficiente, mas nunca para um lançamento oficial.
+Pois bem, agora 3 anos depois, com a magia da IA consegui resolver o que eu, pessoalmente, não resolvia: compreender como que faz para a conexão ao servidor funcionar. Com uma ajuda aqui e ali, agora finalmente essa etapa está concluída: ao clicar em Concluir e exportar, a imagem E a lista de dados de tudo adicionado na praça são enviados para um servidor remoto.
+<img width="2280" height="1080" alt="Screenshot_20260629_142033_rePraa" src="https://github.com/user-attachments/assets/ed4ac814-8763-4fd8-96c6-6241348e17d7" />
+Vídeo: https://youtu.be/WvjXkMh-hnE
+
+### Animações da UI e ajustes visuais
+Agora que o principal desafio técnico estava concluído, foi o momento de avançar então para que a interface ficasse do jeito desejado. Com a biblioteca LeanTween, adicionei animações para os principais momentos do flow de uso, dando ainda mais vida e personalidade para a experiência. A ideia aqui, lembrando, é de incentivar ao usuário que ele imagine a sua praça do jeito que quiser, sem auto censura, e essa sensação de jogo, agora fortalecida pelas animações quase cartoon, são um incentivador desse potencial de que não precisamos nos reter com burocracias imaginárias, podemos sonhar nossa cidade do jeito que quisermos.
+
+Além disso, também atualizei a aparência do painel com as informações dos objetos, deixando as informações muito mais visíveis graças a uma nova hierarquia e ao uso de elementos visuais ao invés de apenas texto. Por fim, também está funcional o último elemento da UI que ainda não funcionava: a tag de nome, que aparece ao selecionar um objeto já posicionado, agora leva o usuário para a tela do objeto no menu de adição de itens, permitindo consultar todas suas informações e adicionar cópias se assim quiser.
+
+<img width="2280" height="1080" alt="Screenshot_20260629_142700_rePraa" src="https://github.com/user-attachments/assets/b7b0e238-c622-4696-9c15-1707fe3e49a0" />
+Vídeo com as animações: https://youtu.be/uq50LR4Y0YQ?si=j-Uc_a9Nu5nTThJr
